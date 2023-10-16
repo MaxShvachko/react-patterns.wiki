@@ -19,10 +19,8 @@ In this wiki, we've compiled a list of design patterns with real-world examples 
 
 Here's a list of design patterns covered in this repository:
 
-- [Singleton Pattern in React](./Singleton-Pattern.md)
-- [Observer Pattern in React](./Observer-Pattern.md)
 - [Factory Pattern in React](./Factory-Pattern.md)
-- [Facade Pattern in React](./Facade-Pattern.md)
+
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
