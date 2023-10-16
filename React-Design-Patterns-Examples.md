@@ -20,6 +20,7 @@ In this wiki, we've compiled a list of design patterns with real-world examples 
 Here's a list of design patterns covered in this repository:
 
 - [Factory Pattern in React](./Factory-Pattern.md)
+- [Abstract Factory Pattern in React](./Abstract-Factory.md)
 
 - [More Coming Soon](#) - We're constantly adding new examples!
 
