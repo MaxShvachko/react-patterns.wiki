@@ -40,6 +40,6 @@ Your contributions will help developers learn and apply React design patterns ef
 
 ## License
 
-This repository is licensed under the [MIT License](./LICENSE), which allows you to use the content freely in your projects. Be sure to check the license file for more details.
+This repository is licensed under the [MIT License](./LICENSE), which allows you to use the content freely in your projects.
 
 Happy coding with React design patterns!
