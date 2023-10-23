@@ -28,6 +28,7 @@ Here's a list of design patterns covered in this repository:
 - [Decorator](./Decorator.md)
 - [Facade](./Facade.md)
 - [Flyweight](./Flyweight.md)
+- [Proxy](./Proxy.md)
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
