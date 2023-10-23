@@ -24,6 +24,7 @@ Here's a list of design patterns covered in this repository:
 - [Singleton Pattern in React](./Singleton.md)
 - [Adapter Pattern in React](./Adapter.md)
 - [Bridge Pattern in React](./Bridge.md)
+- [Composite Pattern in React](./Composite.md)
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
