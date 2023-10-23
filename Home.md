@@ -22,6 +22,7 @@ Here's a list of design patterns covered in this repository:
 - [Factory Pattern in React](./Factory-Pattern.md)
 - [Abstract Factory Pattern in React](./Abstract-Factory.md)
 - [Singleton Pattern in React](./Singleton.md)
+- [Adapter Pattern in React](./Adapter.md)
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
