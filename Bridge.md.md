@@ -13,7 +13,7 @@ function AbstractToggler({ triggerRenderProp }) {
 
   return (
     <div>
-      <h2>Abstractio toggler</h2>
+      <h2>Abstract toggler</h2>
       {isShow ? 'Show' : 'Hide'}
       {triggerRenderProp({ onClick })}
     </div>
