@@ -29,6 +29,7 @@ Here's a list of design patterns covered in this repository:
 - [Facade](./Facade.md)
 - [Flyweight](./Flyweight.md)
 - [Proxy](./Proxy.md)
+- [Chain of Responsibility](./Chain-of-Responsibility.md)
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
