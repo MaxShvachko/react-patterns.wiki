@@ -33,6 +33,7 @@ Here's a list of design patterns covered in this repository:
 - [Command](./Command.md)
 - [Iterator](./Iterator.md)
 - [Mediator](./Mediator.md)
+- [Memento](./Memento.md)
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
