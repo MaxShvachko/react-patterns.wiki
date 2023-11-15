@@ -32,6 +32,7 @@ Here's a list of design patterns covered in this repository:
 - [Chain of Responsibility](./Chain-of-Responsibility.md)
 - [Command](./Command.md)
 - [Iterator](./Iterator.md)
+- [Mediator](./Mediator.md)
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
