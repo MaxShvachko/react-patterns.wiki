@@ -1,4 +1,4 @@
-The Memento pattern involves capturing and externalizing an object's internal state so that the object can be restored to this state later. Here's an example of how you might implement a simple version of the Memento pattern in a React application using TypeScript:
+The Memento pattern involves capturing and externalizing an object's internal state so that the object can be restored to this state later. Here's an example of how you might implement a simple version of the Memento pattern in a React application:
 
 ```tsx
 import React, { useState, ChangeEventHandler } from 'react';
