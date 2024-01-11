@@ -34,7 +34,7 @@ Here's a list of design patterns covered in this repository:
 - [Iterator](./Iterator.md)
 - [Mediator](./Mediator.md)
 - [Memento](./Memento.md)
-- [Observer](./Observer.md)
+- [Strategy](./Strategy.md)
 - [More Coming Soon](#) - We're constantly adding new examples!
 
 Each pattern includes detailed explanations and code examples for a better understanding.
