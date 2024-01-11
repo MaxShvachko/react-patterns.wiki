@@ -1,6 +1,6 @@
 Strategy is a behavioral design pattern that lets you define a family of algorithms, put each of them into a separate class, or function.
 
-This is an example of using the Strategy pattern in React with TypeScript without using classes, using function components and hooks:
+This is an example of using the Strategy pattern in React with TypeScript using function components and hooks:
 
 ```tsx
 import React, { useState } from 'react';
