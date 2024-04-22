@@ -19,8 +19,8 @@ In this wiki, we've compiled a list of design patterns with real-world examples 
 
 Here's a list of design patterns covered in this repository:
 
-- [Factory](./Factory-Pattern.md)
-- [Abstract](./Abstract-Factory.md)
+- [Factory](./Factory-Pattern)
+- [Abstract](./Abstract-Factory)
 - [Singleton](./Singleton.md)
 - [Adapter](./Adapter.md)
 - [Bridge](./Bridge.md)
