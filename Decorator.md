@@ -51,4 +51,51 @@ In this example:
 
 - The `App` component demonstrates how you can use the decorated components in your application. It includes the original `BasicComponent` and two decorated components, each with different styles.
 
+#### The implementation with React Hook API.
+
+### Breakdown:
+
+1. **BasicComponent:**
+   - A simple, stateless React component that receives a `text` prop and renders it inside a `<div>`.
+   ```jsx
+   function BasicComponent({ text }) {
+     return <div>{text}</div>;
+   }
+   ```
+
+2. **BasicStoreComponent:**
+   - This is a **decorator component**. It enhances the original `BasicComponent` by adding additional functionality (in this case, text retrieved from a store).
+   - It uses a hook `useTextStore()` (not defined here) to fetch the `text` value from a store or a context, then passes this text as a prop to the `BasicComponent`.
+   - The decorator pattern allows you to wrap the original component (`BasicComponent`) with extra behavior without altering the original component's logic.
+   ```jsx
+   function BasicStoreComponent({ ...props }) {
+     const text = useTextStore();
+
+     return <BasicComponent { ...props } text={text} />;
+   }
+   ```
+
+3. **App Component:**
+   - The `App` component demonstrates how to use both the original `BasicComponent` and the enhanced `BasicStoreComponent`.
+   - It renders:
+     - A regular `BasicComponent` with hardcoded text `"Basic Component"`.
+     - A `BasicStoreComponent`, which dynamically gets the `text` from a store using the `useTextStore` hook and passes it to `BasicComponent`.
+   ```jsx
+   function App() {
+     return (
+       <div>
+         <h1>Decorator Pattern Example</h1>
+         <BasicComponent text="Basic Component" />
+         <BasicStoreComponent />
+       </div>
+     );
+   }
+   ```
+
+### Key Points:
+- **BasicComponent** is the original component, which receives `text` as a prop.
+- **BasicStoreComponent** is a wrapper (decorator) that retrieves additional information (`text`) and passes it to `BasicComponent`.
+
+---
+
 The Decorator pattern allows you to add features or behavior to components in a flexible and reusable way without modifying their source code. This can be especially useful in situations where you want to apply enhancements or modifications to components while keeping their core functionality intact.
